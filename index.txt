@@ -1,0 +1,79 @@
+!+ enter for boaler plate 
+<>
+heading: h1 to h6
+font size 
+font weight = boldness
+seo search engine optimization 
+use h1 one time 
+a enter to get anchor tag
+target blank open in new tab 
+href + target = creates hyperlink 
+ctrl + l backspace clean whole line 
+link + enter foe adding css file 
+
+in css , to change color use inside  heading type color and color name  
+
+
+form details 
+tags types 
+- sematic tag = makes meaning 
+-non sematic tag = random tags
+
+
+label automatically goes to the desire input box 
+br for next line 
+
+use required property to 
+
+
+
+git init
+u-untracked
+m - modified
+a - added /tracked
+git add filename.html
+//for commiting
+git commit -m "Intial commit"
+
+to be in next folder - cd
+to br in the previous folder - cd..
+cls - for clearing terminal 
+
+css commands
+three type of css
+1. inline - use inside html tags
+  <h1 style =" color : red;"> this is random </h1>
+2.internal - use in html head tag using style tag 
+<style>
+h1{
+    color:red
+}
+</style>
+
+
+
+use class more then id 
+only 5 percent in a website use less (id tag)
+
+
+div tag used for 
+-boxes rectangular shapes 
+-container 
+
+for making direct class with div use -.main and for id use -#id 
+
+margin-space outside the box 
+type of margin 
+-margin-left
+-margin-right
+-margin-top
+-margin-bottom 
+
+padding is the space inside the box 
+type of padding 
+-same as margin 
+
+for border use 
+border: size style color;
+border-radius:50%
+make sure your width and height is same 
